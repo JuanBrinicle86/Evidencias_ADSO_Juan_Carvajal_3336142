@@ -1,0 +1,114 @@
+:root {
+    color-scheme: dark;
+    --fondo: #111827;
+    --superficie: #1f2937;
+    --acento: #f59e0b;
+    --secundario: #e5e7eb;
+    --texto: #fff;
+    --borde: #465368;
+    --error: #fda4af;
+    font-family: system-ui, sans-serif;
+    line-height: 1.55;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main { flex: 1; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 7vw, 5.5rem); letter-spacing: -.055em; }
+h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+h3 { font-size: 1.16rem; }
+p { color: var(--secundario); overflow-wrap: anywhere; }
+a { color: var(--acento); text-underline-offset: .22em; }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 4px; }
+.contenedor { width: min(100% - 2rem, 72rem); margin-inline: auto; }
+.cabecera, .pie { background: var(--superficie); }
+.cabecera { border-bottom: 1px solid var(--borde); }
+.barra { display: flex; gap: .65rem 1.5rem; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-block: .9rem; }
+.marca { font-size: 1.25rem; font-weight: 800; color: var(--texto); text-decoration: none; }
+.marca span, .hero h1 span { color: var(--acento); }
+nav { display: flex; flex-wrap: wrap; gap: .25rem .45rem; }
+nav a { padding: .35rem .5rem; color: var(--secundario); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { color: var(--acento); text-decoration: underline; }
+.hero {
+    margin-block: 2rem;
+    padding: clamp(1.25rem, 5vw, 4rem);
+    border: 1px solid var(--borde);
+    border-radius: 1.25rem;
+    background: linear-gradient(120deg, var(--superficie), var(--fondo));
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 1.25rem;
+}
+.hero p { font-size: clamp(1rem, 2vw, 1.2rem); margin-block: .75rem 1.5rem; }
+.hero .subtitulo { font-size: 1rem; margin-block: 0 .75rem; }
+.hero-arte { color: var(--acento); }
+svg { display: block; width: 100%; }
+.guia { stroke: var(--borde); stroke-width: 1; }
+.boton {
+    display: inline-flex;
+    align-items: center;
+    gap: .7rem;
+    padding: .65rem 1rem;
+    border: 0;
+    border-radius: .5rem;
+    background: var(--acento);
+    color: var(--fondo);
+    font: inherit;
+    font-weight: 750;
+    text-decoration: none;
+    cursor: pointer;
+}
+.boton:hover { background: #fbbf24; }
+.intro { padding-block: 2.75rem 1.5rem; }
+.intro p { margin-top: .75rem; }
+.seccion { margin-bottom: 2.5rem; }
+.seccion h2 { margin-bottom: .9rem; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.tarjeta, .panel { background: var(--superficie); border: 1px solid var(--borde); border-radius: .9rem; }
+.tarjeta { display: flex; flex-direction: column; }
+.foto-producto {
+    height: 13rem;
+    padding: 1rem;
+    background: var(--texto);
+    border-radius: .85rem .85rem 0 0;
+}
+.foto-producto img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.detalle { display: flex; flex: 1; flex-direction: column; gap: .55rem; padding: 1rem; }
+.codigo { font: .87rem ui-monospace, monospace; letter-spacing: .045em; color: var(--secundario); }
+.tarjeta-pie { margin-top: auto; padding-top: .45rem; display: flex; flex-wrap: wrap; gap: .4rem 1rem; justify-content: space-between; }
+.tarjeta-pie strong { color: var(--acento); }
+.contacto { max-width: 44rem; }
+.panel { margin-bottom: 2.75rem; padding: clamp(1rem, 4vw, 2rem); }
+.formulario, .confirmacion { display: grid; gap: 1rem; justify-items: start; }
+.campo { display: grid; gap: .3rem; width: 100%; }
+label { font-weight: 650; }
+input, textarea {
+    width: 100%;
+    min-width: 0;
+    padding: .65rem .75rem;
+    border: 1px solid #78869b;
+    border-radius: .45rem;
+    background: var(--fondo);
+    color: var(--texto);
+    font: inherit;
+}
+textarea { resize: vertical; }
+[aria-invalid="true"] { border-color: var(--error); }
+.error { color: var(--error); }
+.ayuda, .pie p { font-size: .9rem; }
+.pie { border-top: 1px solid var(--borde); }
+
+@media (max-width: 40rem) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-arte { width: min(100%, 18rem); justify-self: center; }
+}
