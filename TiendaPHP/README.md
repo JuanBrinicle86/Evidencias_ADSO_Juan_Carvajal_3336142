@@ -2,7 +2,15 @@
 
 Tienda ficticia en español para una demostración académica de PHP. La página de inicio presenta instrumentos destacados y el catálogo agrupa nueve instrumentos con fotografías y precios de referencia en pesos colombianos (COP). El enlace Comprar de cada ficha abre la solicitud simulada con el código del instrumento.
 
-## Requisitos y ejecución
+## Demostración en línea
+
+La aplicación se encuentra desplegada y disponible públicamente mediante HTTPS.
+
+**Acceder a String Store:** [https://stringstore.alwaysdata.net/](https://stringstore.alwaysdata.net/)
+
+No se requiere instalar PHP, descargar el código fuente ni realizar configuraciones adicionales para utilizar la aplicación desde el navegador.
+
+## Requisitos para ejecución local
 
 Se verificó con PHP 8.5.9 CLI y las extensiones `mbstring` y `filter`. Se requiere un navegador y el puerto local 8000 disponible.
 
@@ -27,4 +35,6 @@ Puedes solicitar un código como `GTR-001`. PHP valida los cuatro campos y confi
 
 ## Fotografías
 
-Las nueve fotografías suministradas para la entrega local usan los nombres registrados en el catálogo. Cuatro son WebP (`.webp`) y cinco son JPEG (`.jpg`). La procedencia, atribución y autorización de reutilización pública están pendientes de confirmación antes de publicar.
+El catálogo incorpora nueve fotografías provenientes de una biblioteca de imágenes gratuitas. Cuatro utilizan el formato WebP (`.webp`) y cinco el formato JPEG (`.jpg`).
+
+Las imágenes se utilizan exclusivamente con fines académicos y sin propósito comercial.
